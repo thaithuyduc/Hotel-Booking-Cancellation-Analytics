@@ -49,6 +49,8 @@ The project uses the **Hotel Booking Demand** dataset published by Nuno Antonio,
 
 The dataset includes customer demographics, reservation information, room details, booking channels, pricing, and cancellation status.
 
+Dataset can be found in this link: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand/data
+
 ---
 
 # Data Preprocessing
